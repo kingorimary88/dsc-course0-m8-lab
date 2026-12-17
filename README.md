@@ -134,20 +134,21 @@ The client should avoid selecting aircraft models based on injury fractions alon
 
 
 ## 10. Project Structure
-
-```text
-Aviation-Accidents-Analysis/
+dsc-course0-m8-lab/
+│
+├── .gitignore
+├── README.md
+│
+├── Aviation_Accidents_Cleaning.ipynb
+├── Aviation_Accidents_Data_Analysis.ipynb
 │
 ├── data/
 │   └── Aviation_Cleaned.csv
 │
-├── notebooks/
-│   └── Aviation_Accidents_Analysis.ipynb
-│
-├── README.md
-│
-└── requirements.txt
-```
+└── images/
+    ├── aircraft_comparison.png
+    ├── injury_fraction.png
+    └── destruction_fraction.png
 
 ## 12. Limitations
 

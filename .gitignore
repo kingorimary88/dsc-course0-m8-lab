@@ -1,0 +1,18 @@
+# Jupyter Notebook checkpoints       
+.ipynb_chckpoints/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Large datasets
+# Uncomment the next line if you do not want to upload CSV files
+# data/*.csv
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Environment files
+.env
+
+
